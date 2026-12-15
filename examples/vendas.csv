@@ -1,0 +1,8 @@
+pedido;data;cliente;produto;quantidade;valor_unitario
+PV-001;2026-11-04;Aurora Industrial;Sensor Industrial;4;285,00
+PV-001;2026-11-04;Aurora Industrial;Gateway IoT;2;1499,00
+PV-002;2026-11-06;Vale Verde Logística;Sensor Industrial;6;285,00
+PV-002;2026-11-06;Vale Verde Logística;Gateway IoT;1;1499,00
+PV-003;2026-11-08;Horizonte Energia;Sensor Industrial;3;285,00
+PV-004;2026-11-10;Nortevia Transportes;Gateway IoT;2;1499,00
+
